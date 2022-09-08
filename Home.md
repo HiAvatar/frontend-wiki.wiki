@@ -55,10 +55,10 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 ![Redux toolkit](https://img.shields.io/badge/redux-ededed?style=for-the-badge&logo=redux&logoColor=764ABC)
 
 
-![React Router](https://img.shields.io/badge/React Router-ededed?style=for-the-badge&logo=ReactRouter&logoColor=CA4245)
 
+<img src="https://img.shields.io/badge/React Router-ededed?style=for-the-badge&logo=ReactRouter&logoColor=CA4245"/>
 ![styled-components](https://img.shields.io/badge/styled-components-DB7093?style=for-the-badge&logo=styled-components&logoColor=ffffff)
-<img src="https://img.shields.io/badge/React Router-ff6994?style=flat&logo=ReactRouter&logoColor=CA4245"/>
+
 <img src="https://img.shields.io/badge/styled components-DB7093?style=for-the-badge&logo=styled-components&logoColor=ffffff">
 
 ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=Prettier&logoColor=ffffff)
