@@ -59,5 +59,6 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 
 
 
+![Yarn](https://img.shields.io/badge/yarn-61DAFB?style=for-the-badge&logo=yarn&logoColor=ffffff)
 ## 🛠 권장 사양
 
