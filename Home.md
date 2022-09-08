@@ -62,8 +62,10 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 ![JavaScript](https://img.shields.io/badge/javaScript-dddddd?style=for-the-badge&logo=javaScript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/react-dddddd?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-
+![styled-components](https://img.shields.io/badge/styled-components-DB7093?style=for-the-badge&logo=styled-components&logoColor=ffffff)
 
 ![Yarn](https://img.shields.io/badge/yarn-61DAFB?style=for-the-badge&logo=yarn&logoColor=ffffff)
-## 🛠 권장 사양
+## 
+
+🛠 권장 사양
 
