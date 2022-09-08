@@ -1,1 +1,1 @@
-Welcome to the frontend-wiki wiki!
+Welcome to the frontend-wiki
