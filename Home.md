@@ -46,17 +46,6 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 
 ## 📚 사용 기술
 ## 📚 사용한 메인 기술 및 라이브러리
-![html](https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=javaScript&logoColor=ffffff)
-![css](https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=javaScript&logoColor=ffffff)
-![JavaScript](https://img.shields.io/badge/javaScript-F7DF1E?style=for-the-badge&logo=javaScript&logoColor=ffffff)
-![React](https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=ffffff)
-
-<img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-<img src="https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=vite&logoColor=ffffff">
-
 ![html](https://img.shields.io/badge/html-dddddd?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![css](https://img.shields.io/badge/css-dddddd?style=for-the-badge&logo=css3&logoColor=1572B6)
 ![JavaScript](https://img.shields.io/badge/javaScript-dddddd?style=for-the-badge&logo=javaScript&logoColor=F7DF1E)
