@@ -46,11 +46,11 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 
 ## 📚 사용 기술
 ## 📚 사용한 메인 기술 및 라이브러리
-![html](https://img.shields.io/badge/html-#ededed?style=for-the-badge&logo=html5&logoColor=E34F26)
-![css](https://img.shields.io/badge/css-#ededed?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/javaScript-#ededed?style=for-the-badge&logo=javaScript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/react-#ededed?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux toolkit](https://img.shields.io/badge/redux-#ededed?style=for-the-badge&logo=redux&logoColor=764ABC)
+![html](https://img.shields.io/badge/html-ededed?style=for-the-badge&logo=html5&logoColor=E34F26)
+![css](https://img.shields.io/badge/css-ededed?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/javaScript-ededed?style=for-the-badge&logo=javaScript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/react-ededed?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux toolkit](https://img.shields.io/badge/redux-ededed?style=for-the-badge&logo=redux&logoColor=764ABC)
 
 ![styled-components](https://img.shields.io/badge/styled-components-DB7093?style=for-the-badge&logo=styled-components&logoColor=ffffff)
 
