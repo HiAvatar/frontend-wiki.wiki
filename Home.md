@@ -56,7 +56,7 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 
 <img src="https://img.shields.io/badge/React Router-ededed?style=for-the-badge&logo=ReactRouter&logoColor=CA4245"/>
 
-<img src="https://img.shields.io/badge/styled components-ededed?style=for-the-badge&logo=styled-components&logoColor=ffffff">
+<img src="https://img.shields.io/badge/styled components-ededed?style=for-the-badge&logo=styled-components&logoColor=DB7093">
 
 ![Prettier](https://img.shields.io/badge/Prettier-ededed?style=for-the-badge&logo=Prettier&logoColor=F7B93E)
 ![ESLint](https://img.shields.io/badge/ESLint-ededed?style=for-the-badge&logo=ESLint&logoColor=4B32C3)
