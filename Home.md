@@ -54,10 +54,7 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 ![React](https://img.shields.io/badge/react-ededed?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Redux toolkit](https://img.shields.io/badge/redux-ededed?style=for-the-badge&logo=redux&logoColor=764ABC)
 
-
-
 <img src="https://img.shields.io/badge/React Router-ededed?style=for-the-badge&logo=ReactRouter&logoColor=CA4245"/>
-![styled-components](https://img.shields.io/badge/styled-components-DB7093?style=for-the-badge&logo=styled-components&logoColor=ffffff)
 
 <img src="https://img.shields.io/badge/styled components-DB7093?style=for-the-badge&logo=styled-components&logoColor=ffffff">
 
