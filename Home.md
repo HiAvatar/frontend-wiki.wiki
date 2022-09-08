@@ -50,7 +50,7 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 ![css](https://img.shields.io/badge/css-dddddd?style=for-the-badge&logo=css3&logoColor=1572B6)
 ![JavaScript](https://img.shields.io/badge/javaScript-dddddd?style=for-the-badge&logo=javaScript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/react-dddddd?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux toolkit](https://img.shields.io/badge/react-dddddd?style=for-the-badge&logo=redux&logoColor=764ABC)
+![Redux toolkit](https://img.shields.io/badge/redux-dddddd?style=for-the-badge&logo=redux&logoColor=764ABC)
 
 ![styled-components](https://img.shields.io/badge/styled-components-DB7093?style=for-the-badge&logo=styled-components&logoColor=ffffff)
 
