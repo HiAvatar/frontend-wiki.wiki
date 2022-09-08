@@ -57,6 +57,11 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
 <img src="https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=vite&logoColor=ffffff">
 
+![html](https://img.shields.io/badge/html-dddddd?style=for-the-badge&logo=html5&logoColor=E34F26)
+![css](https://img.shields.io/badge/css-dddddd?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/javaScript-dddddd?style=for-the-badge&logo=javaScript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/react-dddddd?style=for-the-badge&logo=react&logoColor=61DAFB)
+
 
 
 ![Yarn](https://img.shields.io/badge/yarn-61DAFB?style=for-the-badge&logo=yarn&logoColor=ffffff)
