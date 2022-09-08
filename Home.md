@@ -60,7 +60,6 @@ Hi, Avatar 사이트를 제작하는 프로젝트에서 FE 부분에 대한 기�
 <img src="https://img.shields.io/badge/Prettier-ededed?style=for-the-badge&logo=Prettier&logoColor=F7B93E">
 <img src="https://img.shields.io/badge/ESLint-ededed?style=for-the-badge&logo=ESLint&logoColor=4B32C3">
 <img src="https://img.shields.io/badge/Netlify-ededed?style=for-the-badge&logo=Netlify&logoColor=00C7B7">
-## 
 
-🛠 권장 사양
+## 🛠 권장 사양
 
