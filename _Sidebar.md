@@ -5,3 +5,4 @@
 - [트러블 슈팅 템플릿](https://github.com/HiAvatar/frontend-wiki/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## 🐛 트러블 슈팅
+- [전역 스타일 폰트 무효화 이슈](https://github.com/HiAvatar/frontend-wiki/wiki/%EA%B8%B0%EC%A1%B4%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%91%90%EC%97%88%EB%8D%98-%EC%A0%84%EC%97%AD-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%ED%8F%B0%ED%8A%B8%EB%A5%BC-cdn-%EB%B0%A9%EC%8B%9D%EC%9D%98-reset-css%EA%B0%80-%EB%AC%B4%ED%9A%A8%ED%99%94-%EC%8B%9C%EC%BC%B0%EB%8D%98-%EC%9D%B4%EC%8A%88)
