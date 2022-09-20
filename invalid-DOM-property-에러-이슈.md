@@ -1,6 +1,6 @@
 # 1️⃣ 어쩌다 버그를 마주했는가
 
-- svg 아이콘이 적용된 컴포넌트를 수정하고 페이지를 확인하는 중 콘솔 창의 아래의 에러를 발견하였다.
+- svg 아이콘이 적용된 컴포넌트를 수정하고 페이지를 확인하는 중 콘솔 창에 아래의 에러를 발견하였다.
 <img width="672" alt="image" src="https://user-images.githubusercontent.com/52659692/191247229-0adabd7a-5f5a-4598-b1ac-5f1cf0ebf7ad.png">
 
 # 2️⃣ 원인은 무엇인가
